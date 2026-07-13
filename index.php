@@ -6,8 +6,12 @@ ini_set('display_errors', '1');
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/helpers/ui.php';
 
-$uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
-$uri = str_replace(BASE_PATH, '', (string) $uri);
+$uri = (string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+
+if (BASE_PATH !== '' && strpos($uri, BASE_PATH) === 0) {
+    $uri = substr($uri, strlen(BASE_PATH));
+}
+
 $uri = trim($uri, '/');
 
 if ($uri === '' || $uri === 'index.php') {

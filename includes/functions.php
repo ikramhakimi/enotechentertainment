@@ -1,6 +1,16 @@
 <?php
 
-define('BASE_PATH', '/enotechentertainment');
+function app_base_path() {
+  $host = $_SERVER['HTTP_HOST'] ?? '';
+
+  if (preg_match('/^(localhost|127\.0\.0\.1)(:\d+)?$/', $host) === 1) {
+    return '/enotechentertainment';
+  }
+
+  return '';
+}
+
+define('BASE_PATH', app_base_path());
 
 function url($path = '') {
     return BASE_PATH . '/' . ltrim($path, '/');
