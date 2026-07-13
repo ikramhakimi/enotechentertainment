@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News — ENOTECH MUSIC GROUP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=1781892618">
+<link rel="stylesheet" href="/assets/css/style.css?v=1781892515">
+<link rel="stylesheet" href="/assets/css/font.css?v=1781892424">
+<link rel="stylesheet" href="/assets/css/responsive.css?v=1781888896">
+</head>
+<body class="bg-neutral-950 text-neutral-100" data-page="news">
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<nav
+  id="main-nav"
+  class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-5 py-4 transition-[background,padding] duration-400 md:px-6 md:py-4.5 lg:px-12 lg:py-5.5"
+>
+  <a class="nav-logo relative cursor-pointer no-underline" href="/">
+    <img
+      class="h-9 w-auto"
+      src="/assets/images/logo-enotech.svg?v=1774512342"
+      alt="ENOTECH Music Group logo"
+    >
+  </a>
+  <div class="nav-links hidden items-center gap-9 lg:flex">
+    <a href="/" data-page="home" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Home</a>
+    <a href="/artists" data-page="artists" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Artists</a>
+    <a href="/releases" data-page="releases" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Releases</a>
+    <a href="/news" data-page="news" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 active text-neutral-100">News</a>
+    <a href="/about" data-page="about" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">About</a>
+    <a class="nav-cta inline-block cursor-pointer border-0 bg-[var(--accent)] px-5.5 py-2.5 text-xs tracking-widest !font-bold text-black uppercase no-underline transition-[background,transform] hover:bg-[var(--accent2)] hover:text-white  font-mono" href="/booking">Booking</a>
+  </div>
+  <div
+    class="nav-hamburger flex cursor-pointer flex-col gap-[5px] lg:hidden"
+    id="hamburger"
+    role="button"
+    tabindex="0"
+    aria-label="Toggle navigation menu"
+  >
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+  </div>
+</nav>
+<div
+  id="mobile-menu"
+  class="fixed inset-0 z-40 hidden flex-col gap-2 bg-[rgba(8,8,8,0.97)] px-8 pb-10 pt-25"
+>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/">HOME</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/artists">ARTISTS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/releases">RELEASES</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/news">NEWS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/about">ABOUT</a>
+  <a class="font-display cursor-pointer py-3 text-5xl tracking-normal text-[var(--accent)] no-underline" href="/booking">BOOKING</a>
+</div>
+<section class="section-hero relative overflow-hidden bg-neutral-950 px-5 pb-20 pt-40 md:px-6 lg:px-12">
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">News &amp; Updates</div>
+  
+      <h1 class="section-hero__title uppercase font-display">LATEST<br><span class="section-hero__highlight text-[var(--accent)]">ENOTECH</span></h1>
+  
+  
+  </section>
+
+  <div class="news-list flex flex-col gap-0.5 bg-neutral-950 px-5 pb-20 md:px-6 lg:px-12" id="news-list">
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/debut-concert.webp?v=1781843405"
+              alt=""
+              loading="eager"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Artist · Concert</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">HAZE Announces Debut &quot;FAJAR LIVE&quot; Concert at KLCC</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">Local R&amp;B artist HAZE will perform his first Malaysian headline concert at KLCC, bringing the world of FAJAR to the stage for one night only.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-05-12">
+          12 May 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/roster-announcement.webp?v=1781843405"
+              alt=""
+              loading="eager"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Label</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">ENOTECH Music Group Welcomes 3 New Artists in 2025</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">ENOTECH Music Group adds SYAZ, LUQMAN, and electronic duo ZWAVES to a growing roster built around distinct Malaysian voices.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-04-03">
+          3 April 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/single-collaboration.webp?v=1781843405"
+              alt=""
+              loading="eager"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">New Release</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">RYN &amp; DARA Release &quot;Dunia Baru&quot; Collaboration</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">The first collaborative single from RYN and DARA blends indie pop with neo-soul and is now available on all major streaming platforms.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-03-22">
+          22 March 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/festival-lineup.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Festival</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">ENOTECH Artists Join Good Vibes Festival 2025</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">HAZE, ZAFRI, and MXLAN have been confirmed for Good Vibes Festival 2025, marking the label&#039;s biggest festival appearance so far.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-03-10">
+          10 March 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/listening-party.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Release Preview</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">Private Listening Session Opens the World of &quot;FAJAR&quot;</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">A small room of collaborators, producers, and early supporters heard HAZE’s upcoming record in full during an intimate studio playback session.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-02-28">
+          28 February 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/video-shoot.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Video</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">Behind the Scenes of RYN’s Night-Street Visual</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">RYN’s next visual chapter was filmed across a rain-lit Kuala Lumpur night set with a compact crew and a cinematic red-light palette.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-02-14">
+          14 February 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/artist-signing.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Signing</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">SYAZ Signs with ENOTECH Music Group</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">Alternative artist SYAZ joins the roster with a debut project already in motion and a sound shaped by guitar-driven hooks and late-night production.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-01-31">
+          31 January 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/radio-interview.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Media</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">DARA Talks Songwriting, Soul, and Studio Discipline</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">DARA sat down for a long-form radio interview on the process behind her new material and the discipline of building a lasting voice.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-01-18">
+          18 January 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/producer-camp.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Studio</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">ENOTECH Hosts First Producer Camp of the Year</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">Writers, beatmakers, and vocalists gathered for a focused three-day session designed to build new material across the roster.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2025-01-09">
+          9 January 2025        </time>
+      </article>
+          <article
+        class="news-list-item group grid hover:bg-neutral-800 w-full min-w-0 max-w-full grid-cols-1 items-center gap-8 overflow-hidden border-b border-neutral-800 bg-neutral-900 px-8 py-7 text-inherit md:grid-cols-[280px_1fr_auto]"
+        data-news-item
+      >
+        <div class="news-list-img hidden aspect-video w-full overflow-hidden md:block">
+          <div class="news-list-img-inner h-full w-full">
+            <img
+              class="block h-full w-full object-cover"
+              src="/assets/images/news/acoustic-session.webp?v=1781843405"
+              alt=""
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="news-list-content min-w-0">
+          <div class="news-list-tag text-xs tracking-widest mb-2.5 uppercase font-mono">Live Session</div>
+          <h2 class="news-list-title group-hover:text-[var(--accent)] text-[1.8rem] mb-2.5 break-words font-display leading-none">LUQMAN Records Stripped-Back Acoustic Session</h2>
+          <p class="news-list-excerpt text-neutral-500 text-sm font-light max-w-[520px] break-words leading-[1.6]">LUQMAN’s latest live session pares the arrangement down to voice, guitar, and a room quiet enough to let the song breathe.</p>
+        </div>
+        <time class="news-list-date text-neutral-500 text-xs tracking-wider whitespace-nowrap font-mono md:text-right" datetime="2024-12-20">
+          20 December 2024        </time>
+      </article>
+      </div>
+
+  <div class="news-load-more flex flex-col items-center gap-3.5 bg-neutral-950 px-5 pb-24 md:px-6 lg:px-12">
+    <button
+      class="btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest !font-bold btn--accent !border-[var(--accent)] !bg-[var(--accent)] !text-black hover:!border-[var(--accent2)] hover:!bg-[var(--accent2)] hover:!text-white uppercase font-mono"
+      type="button"
+      id="news-load-more"
+      data-max-loads="5"
+    >
+      Load More
+    </button>
+    <p class="news-load-more__status text-neutral-500 text-sm font-mono" id="news-load-more-status" aria-live="polite">
+      Showing 10 stories
+    </p>
+  </div>
+
+  <script type="application/json" id="news-load-more-data">
+    [{"tag":"Artist \u00b7 Concert","title":"HAZE Announces Debut \u0022FAJAR LIVE\u0022 Concert at KLCC","excerpt":"Local R\u0026B artist HAZE will perform his first Malaysian headline concert at KLCC, bringing the world of FAJAR to the stage for one night only.","date":"12 May 2025","image_url":"\/assets\/images\/news\/debut-concert.webp?v=1781843405"},{"tag":"Label","title":"ENOTECH Music Group Welcomes 3 New Artists in 2025","excerpt":"ENOTECH Music Group adds SYAZ, LUQMAN, and electronic duo ZWAVES to a growing roster built around distinct Malaysian voices.","date":"3 April 2025","image_url":"\/assets\/images\/news\/roster-announcement.webp?v=1781843405"},{"tag":"New Release","title":"RYN \u0026 DARA Release \u0022Dunia Baru\u0022 Collaboration","excerpt":"The first collaborative single from RYN and DARA blends indie pop with neo-soul and is now available on all major streaming platforms.","date":"22 March 2025","image_url":"\/assets\/images\/news\/single-collaboration.webp?v=1781843405"},{"tag":"Festival","title":"ENOTECH Artists Join Good Vibes Festival 2025","excerpt":"HAZE, ZAFRI, and MXLAN have been confirmed for Good Vibes Festival 2025, marking the label\u0027s biggest festival appearance so far.","date":"10 March 2025","image_url":"\/assets\/images\/news\/festival-lineup.webp?v=1781843405"},{"tag":"Release Preview","title":"Private Listening Session Opens the World of \u0022FAJAR\u0022","excerpt":"A small room of collaborators, producers, and early supporters heard HAZE\u2019s upcoming record in full during an intimate studio playback session.","date":"28 February 2025","image_url":"\/assets\/images\/news\/listening-party.webp?v=1781843405"},{"tag":"Video","title":"Behind the Scenes of RYN\u2019s Night-Street Visual","excerpt":"RYN\u2019s next visual chapter was filmed across a rain-lit Kuala Lumpur night set with a compact crew and a cinematic red-light palette.","date":"14 February 2025","image_url":"\/assets\/images\/news\/video-shoot.webp?v=1781843405"},{"tag":"Signing","title":"SYAZ Signs with ENOTECH Music Group","excerpt":"Alternative artist SYAZ joins the roster with a debut project already in motion and a sound shaped by guitar-driven hooks and late-night production.","date":"31 January 2025","image_url":"\/assets\/images\/news\/artist-signing.webp?v=1781843405"},{"tag":"Media","title":"DARA Talks Songwriting, Soul, and Studio Discipline","excerpt":"DARA sat down for a long-form radio interview on the process behind her new material and the discipline of building a lasting voice.","date":"18 January 2025","image_url":"\/assets\/images\/news\/radio-interview.webp?v=1781843405"},{"tag":"Studio","title":"ENOTECH Hosts First Producer Camp of the Year","excerpt":"Writers, beatmakers, and vocalists gathered for a focused three-day session designed to build new material across the roster.","date":"9 January 2025","image_url":"\/assets\/images\/news\/producer-camp.webp?v=1781843405"},{"tag":"Live Session","title":"LUQMAN Records Stripped-Back Acoustic Session","excerpt":"LUQMAN\u2019s latest live session pares the arrangement down to voice, guitar, and a room quiet enough to let the song breathe.","date":"20 December 2024","image_url":"\/assets\/images\/news\/acoustic-session.webp?v=1781843405"}]  </script>
+  <footer class="border-t border-neutral-800 bg-neutral-950 px-5 pb-6 pt-10 md:px-6 md:pb-10 md:pt-16 lg:px-12">
+    <div class="footer-top mb-15 grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+      <div class="footer-brand">
+        <a class="footer-logo text-3xl mb-4 inline-block cursor-pointer no-underline font-display" href="/">ENOTECH<span class="text-[var(--accent)]">.</span></a>
+        <p class="footer-tagline text-neutral-500 text-sm font-light mb-6 max-w-[280px] leading-[1.65]">Music Without Limits. A music label nurturing local talent for the global stage.</p>
+        <div class="footer-social flex gap-2.5">
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Instagram">IG</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="TikTok">TK</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="YouTube">YT</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Spotify">SP</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Navigation</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/">Home</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artists">Artists</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/releases">Releases</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/news">News</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Artists</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">HAZE</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">RYN</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">ZAFRI</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">DARA</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">MXLAN</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Contact</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/booking">Booking</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="mailto:hello@enotechmusicgroup.com">hello@enotechmusicgroup.com</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Terms of Use</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-neutral-500 text-xs tracking-wider flex flex-wrap items-center justify-between gap-3 border-t border-neutral-800 pt-6 uppercase font-mono">
+      <span>© 2026 ENOTECH Music Group. All rights reserved.</span>
+      <span>Kuala Lumpur, Malaysia</span>
+      <span class="text-[var(--accent)]">MUSIC WITHOUT LIMITS</span>
+    </div>
+  </footer>
+<script src="/assets/js/main.js?v=1781892611"></script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENOTECH MUSIC GROUP — Music Without Limits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=1781892618">
+<link rel="stylesheet" href="/assets/css/style.css?v=1781892515">
+<link rel="stylesheet" href="/assets/css/font.css?v=1781892424">
+<link rel="stylesheet" href="/assets/css/responsive.css?v=1781888896">
+</head>
+<body class="bg-neutral-950 text-neutral-100" data-page="home">
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<nav
+  id="main-nav"
+  class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-5 py-4 transition-[background,padding] duration-400 md:px-6 md:py-4.5 lg:px-12 lg:py-5.5"
+>
+  <a class="nav-logo relative cursor-pointer no-underline" href="/">
+    <img
+      class="h-9 w-auto"
+      src="/assets/images/logo-enotech.svg?v=1774512342"
+      alt="ENOTECH Music Group logo"
+    >
+  </a>
+  <div class="nav-links hidden items-center gap-9 lg:flex">
+    <a href="/" data-page="home" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 active text-neutral-100">Home</a>
+    <a href="/artists" data-page="artists" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Artists</a>
+    <a href="/releases" data-page="releases" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Releases</a>
+    <a href="/news" data-page="news" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">News</a>
+    <a href="/about" data-page="about" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">About</a>
+    <a class="nav-cta inline-block cursor-pointer border-0 bg-[var(--accent)] px-5.5 py-2.5 text-xs tracking-widest !font-bold text-black uppercase no-underline transition-[background,transform] hover:bg-[var(--accent2)] hover:text-white  font-mono" href="/booking">Booking</a>
+  </div>
+  <div
+    class="nav-hamburger flex cursor-pointer flex-col gap-[5px] lg:hidden"
+    id="hamburger"
+    role="button"
+    tabindex="0"
+    aria-label="Toggle navigation menu"
+  >
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+  </div>
+</nav>
+<div
+  id="mobile-menu"
+  class="fixed inset-0 z-40 hidden flex-col gap-2 bg-[rgba(8,8,8,0.97)] px-8 pb-10 pt-25"
+>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/">HOME</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/artists">ARTISTS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/releases">RELEASES</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/news">NEWS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/about">ABOUT</a>
+  <a class="font-display cursor-pointer py-3 text-5xl tracking-normal text-[var(--accent)] no-underline" href="/booking">BOOKING</a>
+</div>
+  <section class="home-hero relative flex h-screen flex-col justify-end overflow-hidden px-5 pb-12 md:px-6 lg:px-12 lg:pb-16">
+    <div class="home-hero__visual absolute inset-0"></div>
+    <div class="home-hero__bg absolute inset-0 z-10"></div>
+    <!-- Decorative circles -->
+    <svg class="home-hero__decor absolute right-[12%] top-[18%] z-10 opacity-15" width="320" height="320" viewBox="0 0 320 320">
+      <circle cx="160" cy="160" r="158" stroke="#FF3A1E" stroke-width="0.5" fill="none"/>
+      <circle cx="160" cy="160" r="120" stroke="#FF3A1E" stroke-width="0.5" fill="none" stroke-dasharray="4 8"/>
+      <circle cx="160" cy="160" r="60" stroke="#FF3A1E" stroke-width="0.5" fill="none"/>
+      <line x1="0" y1="160" x2="320" y2="160" stroke="#FF3A1E" stroke-width="0.3" opacity="0.5"/>
+      <line x1="160" y1="0" x2="160" y2="320" stroke="#FF3A1E" stroke-width="0.3" opacity="0.5"/>
+    </svg>
+    <div class="home-hero__content relative z-20 max-w-[720px]">
+      <div class="home-hero__badge text-xs tracking-widest mb-6 inline-flex items-center gap-2 border border-[rgba(255,58,30,0.3)] px-3.5 py-1.5 uppercase font-mono">Now Available — New Music</div>
+      <h1 class="home-hero__title uppercase font-display">NEW<em>SOUND</em></h1>
+      <p class="home-hero__sub text-neutral-500 text-base font-light my-5 mb-9 max-w-[460px] leading-[1.65]">A music label built for new artists. We bring Malaysian voices to the world stage.</p>
+      <div class="home-hero__actions flex flex-wrap gap-4">
+        <a class="btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest !font-bold btn--accent !border-[var(--accent)] !bg-[var(--accent)] !text-black hover:!border-[var(--accent2)] hover:!bg-[var(--accent2)] hover:!text-white uppercase no-underline font-mono" href="/artists">
+          Explore Artists
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a class="btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest uppercase no-underline font-mono" href="/releases">Listen Now</a>
+      </div>
+    </div>
+    <div class="home-hero__scroll text-neutral-500 text-xs absolute bottom-16 right-12 z-20 hidden flex-col items-center gap-2 uppercase font-mono lg:flex">
+      Scroll
+      <div class="home-hero__scroll-line bg-gradient-to-b from-neutral-500 to-transparent"></div>
+    </div>
+  </section>
+  <section class="home-ticker overflow-hidden whitespace-nowrap border-y border-neutral-800 bg-neutral-900 py-2.5">
+    <div class="home-ticker__inner ticker-inner text-neutral-500 text-xs tracking-widest uppercase font-mono">
+      ENOTECH Music Group <span class="text-[var(--accent)]">✦</span> Music Without Limits <span class="text-[var(--accent)]">✦</span> HAZE — New Album <span class="text-[var(--accent)]">✦</span> RYN — Dunia Baru (feat. DARA) <span class="text-[var(--accent)]">✦</span> ZAFRI — Ombak Single <span class="text-[var(--accent)]">✦</span> ENOTECH Music Group <span class="text-[var(--accent)]">✦</span> Music Without Limits <span class="text-[var(--accent)]">✦</span> HAZE — New Album <span class="text-[var(--accent)]">✦</span> RYN — Dunia Baru (feat. DARA) <span class="text-[var(--accent)]">✦</span> ZAFRI — Ombak Single <span class="text-[var(--accent)]">✦</span> ENOTECH Music Group <span class="text-[var(--accent)]">✦</span> Music Without Limits <span class="text-[var(--accent)]">✦</span> HAZE — New Album <span class="text-[var(--accent)]">✦</span> RYN — Dunia Baru (feat. DARA) <span class="text-[var(--accent)]">✦</span> ZAFRI — Ombak Single <span class="text-[var(--accent)]">✦</span>
+      ENOTECH Music Group <span class="text-[var(--accent)]">✦</span> Music Without Limits <span class="text-[var(--accent)]">✦</span> HAZE — New Album <span class="text-[var(--accent)]">✦</span> RYN — Dunia Baru (feat. DARA) <span class="text-[var(--accent)]">✦</span> ZAFRI — Ombak Single <span class="text-[var(--accent)]">✦</span> ENOTECH Music Group <span class="text-[var(--accent)]">✦</span> Music Without Limits <span class="text-[var(--accent)]">✦</span> HAZE — New Album <span class="text-[var(--accent)]">✦</span> RYN — Dunia Baru (feat. DARA) <span class="text-[var(--accent)]">✦</span> ZAFRI — Ombak Single <span class="text-[var(--accent)]">✦</span>
+    </div>
+  </section>
+<section class="home-artists bg-neutral-950 px-5 py-16 md:px-6 md:py-20 lg:px-12">
+  <div class="flex flex-col items-start gap-6 mb-8 md:flex-row md:items-end md:justify-between md:mb-12">
+    <div>
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">Our Artists</div>
+      <h2 class="font-display">LOCAL<br>TALENT</h2>
+    </div>
+    <a class="btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest uppercase no-underline font-mono" href="/artists">
+      All Artists
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+
+  <div class="grid grid-cols-2 gap-0.5 md:grid-cols-3 lg:grid-cols-5">
+          <a class="card-artist group card-artist--v1 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=haze" aria-label="View HAZE profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/haze.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">01</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">HAZE</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">R&amp;B / Alt-Soul</div>
+  </div>
+</a>
+          <a class="card-artist group card-artist--v2 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=ryn" aria-label="View RYN profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/ryn.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">02</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">RYN</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Pop / Indie</div>
+  </div>
+</a>
+          <a class="card-artist group card-artist--v3 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=zafri" aria-label="View ZAFRI profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/zafri.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">03</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">ZAFRI</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Hip-Hop / Trap</div>
+  </div>
+</a>
+          <a class="card-artist group card-artist--v4 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=dara" aria-label="View DARA profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/dara.webp?v=1781838364"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">04</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">DARA</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Neo-Soul / Jazz</div>
+  </div>
+</a>
+          <a class="card-artist group card-artist--v5 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=mxlan" aria-label="View MXLAN profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/mxlan.webp?v=1781838364"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">05</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">MXLAN</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Electronic / EDM</div>
+  </div>
+</a>
+      </div>
+</section>
+  <section class="home-release bg-neutral-900 px-5 py-16 grid grid-cols-1 gap-10 items-center md:px-6 md:py-20 lg:px-12 lg:grid-cols-2 lg:gap-20">
+    <div class="home-release__cover release-cover relative mx-auto aspect-square w-[min(100%,480px)] overflow-hidden">
+      <div class="home-release__cover-img release-cover-img relative grid h-full w-[clamp(280px,100%,480px)] place-items-center">
+        <img class="block h-full w-full object-cover" src="/assets/images/home/fajar-cover.webp?v=1781836856" alt="FAJAR album artwork">
+      </div>
+      <div class="home-release__cover-label release-cover-label bg-[var(--accent)] text-black text-xs tracking-widest font-bold absolute z-20 uppercase font-mono">Latest</div>
+      <button class="home-release__play-btn play-btn border-0 bg-[var(--accent)] hover:bg-[var(--accent2)] text-xs tracking-widest absolute bottom-6 right-6 z-20 flex h-14 w-14 items-center justify-center rounded-full uppercase font-mono" aria-label="Play">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="#000"><path d="M5 4l12 6-12 6V4z"/></svg>
+      </button>
+    </div>
+    <div class="home-release__info release-info">
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono mb-4">Latest Release</div>
+      <div class="home-release__title release-title mb-4 leading-[0.9]">FAJAR</div>
+      <div class="home-release__artist release-artist-name text-neutral-500 text-xs tracking-wider mb-6 uppercase font-mono">HAZE — Full Album · 2025</div>
+      <div class="home-release__meta release-meta mb-9 flex gap-7">
+        <div class="home-release__meta-item release-meta-item flex flex-col gap-1">
+          <span class="text-xs text-neutral-500 font-mono uppercase">Genre</span>
+          <span class="text-sm font-medium">R&B / Alt-Soul</span>
+        </div>
+        <div class="home-release__meta-item release-meta-item flex flex-col gap-1">
+          <span class="text-xs text-neutral-500 font-mono uppercase">Tracks</span>
+          <span class="text-sm font-medium">12 Songs</span>
+        </div>
+        <div class="home-release__meta-item release-meta-item flex flex-col gap-1">
+          <span class="text-xs text-neutral-500 font-mono uppercase">Duration</span>
+          <span class="text-sm font-medium">44:32</span>
+        </div>
+      </div>
+      <div class="home-release__platform-links platform-links mb-8 flex flex-wrap gap-3">
+        <a class="home-release__platform-pill platform-pill text-neutral-500 hover:border-[var(--accent)] hover:text-[var(--accent)] text-xs tracking-wider flex items-center gap-1.5 border border-neutral-800 px-4 py-2 uppercase no-underline font-mono" href="#" target="_blank">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+          Spotify
+        </a>
+        <a class="home-release__platform-pill platform-pill text-neutral-500 hover:border-[var(--accent)] hover:text-[var(--accent)] text-xs tracking-wider flex items-center gap-1.5 border border-neutral-800 px-4 py-2 uppercase no-underline font-mono" href="#" target="_blank">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          YouTube
+        </a>
+        <a class="home-release__platform-pill platform-pill text-neutral-500 hover:border-[var(--accent)] hover:text-[var(--accent)] text-xs tracking-wider flex items-center gap-1.5 border border-neutral-800 px-4 py-2 uppercase no-underline font-mono" href="#" target="_blank">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.39.07 2.35.75 3.19.82 1.2-.25 2.37-.96 3.67-.84 1.56.13 2.73.72 3.49 1.9-3.19 1.94-2.46 5.98.5 7.14-.57 1.49-1.29 2.96-2.85 3.86zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+          Apple Music
+        </a>
+      </div>
+      <a class="home-release__all-btn btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest !font-bold btn--accent !border-[var(--accent)] !bg-[var(--accent)] !text-black hover:!border-[var(--accent2)] hover:!bg-[var(--accent2)] hover:!text-white uppercase no-underline font-mono" href="/releases">
+        All Releases
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </section>
+  <section class="home-news bg-neutral-950 px-5 py-16 md:px-6 md:py-20 lg:px-12">
+    <div class="home-news__header flex flex-col items-start gap-6 mb-8 md:flex-row md:items-end md:justify-between md:mb-12">
+      <div class="home-news__title">
+        <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">News & Updates</div>
+        <h2 class="font-display">LATEST</h2>
+      </div>
+      <a class="home-news__all-btn btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest uppercase no-underline font-mono" href="/news">All News</a>
+    </div>
+    <div class="home-news__grid news-grid mt-12 grid grid-cols-1 gap-0.5 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr]">
+      <a class="home-news__card news-card group nc-1 relative block overflow-hidden bg-neutral-900 text-inherit no-underline md:col-span-2 lg:col-span-1" href="/news" aria-label="Read news about HAZE announcing a debut concert">
+        <div class="home-news__card-img news-card-img h-[280px] w-full overflow-hidden md:aspect-auto lg:h-[280px]">
+          <div class="home-news__card-img-inner news-card-img-inner h-full w-full">
+            <img class="block h-full w-full object-cover" src="/assets/images/home/news-haze-live.webp?v=1781836856" alt="">
+          </div>
+        </div>
+        <div class="home-news__card-body news-card-body px-5.5 pb-6 pt-5">
+          <div class="home-news__card-tag news-card-tag text-[var(--accent)] text-xs tracking-widest mb-2 uppercase font-mono">Artist</div>
+          <div class="home-news__card-title news-card-title group-hover:text-[var(--accent)] mb-2.5 text-[1.8rem] font-display leading-none">HAZE Announces Debut "FAJAR LIVE" Concert in KL</div>
+          <div class="home-news__card-date news-card-date text-neutral-500 text-xs tracking-wider font-mono">12 May 2025</div>
+        </div>
+      </a>
+      <a class="home-news__card news-card group nc-2 relative block overflow-hidden bg-neutral-900 text-inherit no-underline" href="/news" aria-label="Read news about ENOTECH Music Group welcoming 3 new artists in 2025">
+        <div class="home-news__card-img news-card-img aspect-video w-full overflow-hidden">
+          <div class="home-news__card-img-inner news-card-img-inner h-full w-full">
+            <img class="block h-full w-full object-cover" src="/assets/images/home/news-roster.webp?v=1781836856" alt="">
+          </div>
+        </div>
+        <div class="home-news__card-body news-card-body px-5.5 pb-6 pt-5">
+          <div class="home-news__card-tag news-card-tag text-[var(--accent)] text-xs tracking-widest mb-2 uppercase font-mono">Label</div>
+          <div class="home-news__card-title news-card-title group-hover:text-[var(--accent)] mb-2.5 text-xl font-display leading-none">ENOTECH Music Group Welcomes 3 New Artists in 2025</div>
+          <div class="home-news__card-date news-card-date text-neutral-500 text-xs tracking-wider font-mono">3 April 2025</div>
+        </div>
+      </a>
+      <a class="home-news__card news-card group nc-3 relative block overflow-hidden bg-neutral-900 text-inherit no-underline" href="/news" aria-label="Read news about RYN releasing the Dunia Baru single">
+        <div class="home-news__card-img news-card-img aspect-video w-full overflow-hidden">
+          <div class="home-news__card-img-inner news-card-img-inner h-full w-full">
+            <img class="block h-full w-full object-cover" src="/assets/images/home/news-collab.webp?v=1781836856" alt="">
+          </div>
+        </div>
+        <div class="home-news__card-body news-card-body px-5.5 pb-6 pt-5">
+          <div class="home-news__card-tag news-card-tag text-[var(--accent)] text-xs tracking-widest mb-2 uppercase font-mono">Release</div>
+          <div class="home-news__card-title news-card-title group-hover:text-[var(--accent)] mb-2.5 text-xl font-display leading-none">RYN Releases "Dunia Baru" feat. DARA</div>
+          <div class="home-news__card-date news-card-date text-neutral-500 text-xs tracking-wider font-mono">22 March 2025</div>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="home-cta bg-neutral-900 px-6 py-24 border-y border-neutral-800 flex flex-col items-start gap-8 lg:px-12 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+    <div class="home-cta__content">
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">Work With Us</div>
+      <h2 class="font-display max-w-xl">WANT TO BOOK<br><span class="text-[var(--accent)]">OUR ARTISTS?</span></h2>
+    </div>
+    <div class="home-cta__actions flex flex-wrap gap-4">
+      <a class="home-cta__primary btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest !font-bold btn--accent !border-[var(--accent)] !bg-[var(--accent)] !text-black hover:!border-[var(--accent2)] hover:!bg-[var(--accent2)] hover:!text-white uppercase no-underline font-mono" href="/booking">
+        Make a Booking
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+      <a class="home-cta__secondary btn border border-neutral-100 bg-transparent text-neutral-100 hover:bg-neutral-100 hover:text-neutral-950 text-xs tracking-widest uppercase no-underline font-mono" href="/about">About Us</a>
+    </div>
+  </section>
+  <footer class="border-t border-neutral-800 bg-neutral-950 px-5 pb-6 pt-10 md:px-6 md:pb-10 md:pt-16 lg:px-12">
+    <div class="footer-top mb-15 grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+      <div class="footer-brand">
+        <a class="footer-logo text-3xl mb-4 inline-block cursor-pointer no-underline font-display" href="/">ENOTECH<span class="text-[var(--accent)]">.</span></a>
+        <p class="footer-tagline text-neutral-500 text-sm font-light mb-6 max-w-[280px] leading-[1.65]">Music Without Limits. A music label nurturing local talent for the global stage.</p>
+        <div class="footer-social flex gap-2.5">
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Instagram">IG</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="TikTok">TK</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="YouTube">YT</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Spotify">SP</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Navigation</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/">Home</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artists">Artists</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/releases">Releases</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/news">News</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Artists</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">HAZE</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">RYN</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">ZAFRI</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">DARA</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">MXLAN</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Contact</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/booking">Booking</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="mailto:hello@enotechmusicgroup.com">hello@enotechmusicgroup.com</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Terms of Use</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-neutral-500 text-xs tracking-wider flex flex-wrap items-center justify-between gap-3 border-t border-neutral-800 pt-6 uppercase font-mono">
+      <span>© 2026 ENOTECH Music Group. All rights reserved.</span>
+      <span>Kuala Lumpur, Malaysia</span>
+      <span class="text-[var(--accent)]">MUSIC WITHOUT LIMITS</span>
+    </div>
+  </footer>
+<script src="/assets/js/main.js?v=1781892611"></script>
+</body>
+</html>

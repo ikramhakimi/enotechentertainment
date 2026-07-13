@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artists — ENOTECH MUSIC GROUP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=1781892618">
+<link rel="stylesheet" href="/assets/css/style.css?v=1781892515">
+<link rel="stylesheet" href="/assets/css/font.css?v=1781892424">
+<link rel="stylesheet" href="/assets/css/responsive.css?v=1781888896">
+</head>
+<body class="bg-neutral-950 text-neutral-100" data-page="artists">
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<nav
+  id="main-nav"
+  class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-5 py-4 transition-[background,padding] duration-400 md:px-6 md:py-4.5 lg:px-12 lg:py-5.5"
+>
+  <a class="nav-logo relative cursor-pointer no-underline" href="/">
+    <img
+      class="h-9 w-auto"
+      src="/assets/images/logo-enotech.svg?v=1774512342"
+      alt="ENOTECH Music Group logo"
+    >
+  </a>
+  <div class="nav-links hidden items-center gap-9 lg:flex">
+    <a href="/" data-page="home" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Home</a>
+    <a href="/artists" data-page="artists" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 active text-neutral-100">Artists</a>
+    <a href="/releases" data-page="releases" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Releases</a>
+    <a href="/news" data-page="news" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">News</a>
+    <a href="/about" data-page="about" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">About</a>
+    <a class="nav-cta inline-block cursor-pointer border-0 bg-[var(--accent)] px-5.5 py-2.5 text-xs tracking-widest !font-bold text-black uppercase no-underline transition-[background,transform] hover:bg-[var(--accent2)] hover:text-white  font-mono" href="/booking">Booking</a>
+  </div>
+  <div
+    class="nav-hamburger flex cursor-pointer flex-col gap-[5px] lg:hidden"
+    id="hamburger"
+    role="button"
+    tabindex="0"
+    aria-label="Toggle navigation menu"
+  >
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+  </div>
+</nav>
+<div
+  id="mobile-menu"
+  class="fixed inset-0 z-40 hidden flex-col gap-2 bg-[rgba(8,8,8,0.97)] px-8 pb-10 pt-25"
+>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/">HOME</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/artists">ARTISTS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/releases">RELEASES</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/news">NEWS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/about">ABOUT</a>
+  <a class="font-display cursor-pointer py-3 text-5xl tracking-normal text-[var(--accent)] no-underline" href="/booking">BOOKING</a>
+</div>
+<section class="section-hero relative overflow-hidden bg-neutral-950 px-5 pb-20 pt-40 md:px-6 lg:px-12">
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">Our Roster</div>
+  
+      <h1 class="section-hero__title uppercase font-display">ARTIS<br><span class="section-hero__highlight text-[var(--accent)]">ENOTECH</span></h1>
+  
+      <p class="section-hero__description text-neutral-500 mt-5 font-light max-w-[480px] text-base leading-[1.7]">From the studio to the stage, these are the voices shaping a new generation of Malaysian music.</p>
+  
+  </section>
+<div class="grid-artists grid grid-cols-2 gap-0.5 bg-neutral-950 px-5 pb-15 md:px-6 lg:grid-cols-3 lg:px-12 lg:pb-20">
+  <a class="card-artist group card-artist--v1 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=haze" aria-label="View HAZE profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/haze.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">01</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">HAZE</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">R&amp;B / Alt-Soul</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v2 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=ryn" aria-label="View RYN profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/ryn.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">02</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">RYN</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Pop / Indie</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v3 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=zafri" aria-label="View ZAFRI profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/zafri.webp?v=1781838362"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">03</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">ZAFRI</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Hip-Hop / Trap</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v4 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=dara" aria-label="View DARA profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/dara.webp?v=1781838364"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">04</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">DARA</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Neo-Soul / Jazz</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v5 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=mxlan" aria-label="View MXLAN profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/mxlan.webp?v=1781838364"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">05</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">MXLAN</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Electronic / EDM</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v6 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=syaz" aria-label="View SYAZ profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/syaz.webp?v=1781838414"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">06</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">SYAZ</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Indie Rock / Alt</div>
+  </div>
+</a>
+  <a class="card-artist group card-artist--v7 relative block aspect-[2/3] cursor-pointer overflow-hidden bg-neutral-900 text-inherit no-underline" href="/artist-detail?artist=luqman" aria-label="View LUQMAN profile">
+  <div class="card-artist__bg absolute inset-0">
+          <img
+        class="card-artist__image block h-full w-full object-cover object-top"
+        src="/assets/images/artists/luqman.webp?v=1781838414"
+        alt=""
+        loading="lazy"
+      >
+      </div>
+  <div class="card-artist__overlay absolute inset-0"></div>
+  <div class="card-artist__hover absolute inset-0 flex items-center justify-center"><div class="card-artist__view-btn text-[var(--accent)] text-xs tracking-widest uppercase font-mono">View Profile</div></div>
+  <div class="card-artist__info absolute bottom-0 left-0 right-0 px-6 py-7">
+    <div class="card-artist__number text-neutral-500 text-xs tracking-widest mb-1.5 font-mono">07</div>
+    <div class="card-artist__name group-hover:text-[var(--accent)] text-3xl font-display">LUQMAN</div>
+    <div class="card-artist__genre text-neutral-500 text-xs tracking-wider mt-1 uppercase font-mono">Malay Pop / Ballad</div>
+  </div>
+</a>
+</div>
+  <footer class="border-t border-neutral-800 bg-neutral-950 px-5 pb-6 pt-10 md:px-6 md:pb-10 md:pt-16 lg:px-12">
+    <div class="footer-top mb-15 grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+      <div class="footer-brand">
+        <a class="footer-logo text-3xl mb-4 inline-block cursor-pointer no-underline font-display" href="/">ENOTECH<span class="text-[var(--accent)]">.</span></a>
+        <p class="footer-tagline text-neutral-500 text-sm font-light mb-6 max-w-[280px] leading-[1.65]">Music Without Limits. A music label nurturing local talent for the global stage.</p>
+        <div class="footer-social flex gap-2.5">
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Instagram">IG</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="TikTok">TK</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="YouTube">YT</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Spotify">SP</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Navigation</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/">Home</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artists">Artists</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/releases">Releases</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/news">News</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Artists</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">HAZE</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">RYN</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">ZAFRI</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">DARA</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">MXLAN</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Contact</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/booking">Booking</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="mailto:hello@enotechmusicgroup.com">hello@enotechmusicgroup.com</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Terms of Use</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-neutral-500 text-xs tracking-wider flex flex-wrap items-center justify-between gap-3 border-t border-neutral-800 pt-6 uppercase font-mono">
+      <span>© 2026 ENOTECH Music Group. All rights reserved.</span>
+      <span>Kuala Lumpur, Malaysia</span>
+      <span class="text-[var(--accent)]">MUSIC WITHOUT LIMITS</span>
+    </div>
+  </footer>
+<script src="/assets/js/main.js?v=1781892611"></script>
+</body>
+</html>

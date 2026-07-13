@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking — ENOTECH MUSIC GROUP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=1781892618">
+<link rel="stylesheet" href="/assets/css/style.css?v=1781892515">
+<link rel="stylesheet" href="/assets/css/font.css?v=1781892424">
+<link rel="stylesheet" href="/assets/css/responsive.css?v=1781888896">
+</head>
+<body class="bg-neutral-950 text-neutral-100" data-page="booking">
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<nav
+  id="main-nav"
+  class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-5 py-4 transition-[background,padding] duration-400 md:px-6 md:py-4.5 lg:px-12 lg:py-5.5"
+>
+  <a class="nav-logo relative cursor-pointer no-underline" href="/">
+    <img
+      class="h-9 w-auto"
+      src="/assets/images/logo-enotech.svg?v=1774512342"
+      alt="ENOTECH Music Group logo"
+    >
+  </a>
+  <div class="nav-links hidden items-center gap-9 lg:flex">
+    <a href="/" data-page="home" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Home</a>
+    <a href="/artists" data-page="artists" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Artists</a>
+    <a href="/releases" data-page="releases" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">Releases</a>
+    <a href="/news" data-page="news" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">News</a>
+    <a href="/about" data-page="about" class="text-xs font-mono uppercase no-underline hover:text-neutral-100 text-neutral-500">About</a>
+    <a class="nav-cta inline-block cursor-pointer border-0 bg-[var(--accent)] px-5.5 py-2.5 text-xs tracking-widest !font-bold text-black uppercase no-underline transition-[background,transform] hover:bg-[var(--accent2)] hover:text-white active font-mono" href="/booking">Booking</a>
+  </div>
+  <div
+    class="nav-hamburger flex cursor-pointer flex-col gap-[5px] lg:hidden"
+    id="hamburger"
+    role="button"
+    tabindex="0"
+    aria-label="Toggle navigation menu"
+  >
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+    <span class="block h-[1.5px] w-6 bg-neutral-100 transition"></span>
+  </div>
+</nav>
+<div
+  id="mobile-menu"
+  class="fixed inset-0 z-40 hidden flex-col gap-2 bg-[rgba(8,8,8,0.97)] px-8 pb-10 pt-25"
+>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/">HOME</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/artists">ARTISTS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/releases">RELEASES</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/news">NEWS</a>
+  <a class="font-display cursor-pointer border-b border-neutral-800 py-3 text-5xl tracking-normal text-neutral-100 no-underline" href="/about">ABOUT</a>
+  <a class="font-display cursor-pointer py-3 text-5xl tracking-normal text-[var(--accent)] no-underline" href="/booking">BOOKING</a>
+</div>
+  <div class="booking-layout grid min-h-screen grid-cols-1 items-start gap-20 bg-neutral-950 px-5 pb-15 pt-30 md:grid-cols-[1fr_1.2fr] md:px-6 md:pb-25 md:pt-40 lg:px-12">
+    <div class="booking-info">
+      <div class="section-label text-[var(--accent)] text-xs tracking-widest uppercase font-mono">Contact Us</div>
+      <h2 class="mb-6 font-display">BOOK<br>AN<br><span class="text-[var(--accent)]">ENOTECH ARTIST.</span></h2>
+      <p class="mb-8 text-sm text-neutral-500 font-light leading-[1.75]">Interested in booking our artists for a concert, festival, collaboration, or media opportunity? Fill in the form and our team will contact you within 48 hours.</p>
+      <div class="contact-detail mb-10 flex flex-col gap-4">
+        <div class="cd-item flex items-start gap-3.5">
+          <div class="cd-icon text-[var(--accent)] text-xs flex h-10 w-10 shrink-0 items-center justify-center border border-neutral-800 font-mono">@</div>
+          <div>
+            <div class="cd-label text-neutral-500 text-xs tracking-wider mb-1 uppercase font-mono">Email</div>
+            <div class="cd-value text-sm font-medium">booking@enotechmusicgroup.com</div>
+          </div>
+        </div>
+        <div class="cd-item flex items-start gap-3.5">
+          <div class="cd-icon text-[var(--accent)] text-xs flex h-10 w-10 shrink-0 items-center justify-center border border-neutral-800 font-mono">KL</div>
+          <div>
+            <div class="cd-label text-neutral-500 text-xs tracking-wider mb-1 uppercase font-mono">Office</div>
+            <div class="cd-value text-sm font-medium">Kuala Lumpur, Malaysia</div>
+          </div>
+        </div>
+        <div class="cd-item flex items-start gap-3.5">
+          <div class="cd-icon text-[var(--accent)] text-xs flex h-10 w-10 shrink-0 items-center justify-center border border-neutral-800 font-mono">48</div>
+          <div>
+            <div class="cd-label text-neutral-500 text-xs tracking-wider mb-1 uppercase font-mono">Response Time</div>
+            <div class="cd-value text-sm font-medium">48 hours (business days)</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-social flex gap-2.5">
+        <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Instagram">IG</a>
+        <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="TikTok">TK</a>
+        <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="WhatsApp">WA</a>
+      </div>
+    </div>
+    <div class="booking-form bg-neutral-900 p-7 md:p-12">
+      <div class="section-label text-[var(--accent)] mb-8 text-xs uppercase font-mono">Enquiry Form</div>
+      <div class="form-row grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div class="form-group mb-6">
+          <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-name">Name</label>
+          <input id="booking-name" type="text" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]" placeholder="Your full name" autocomplete="name">
+        </div>
+        <div class="form-group mb-6">
+          <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-email">Email</label>
+          <input id="booking-email" type="email" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]" placeholder="email@company.com" autocomplete="email">
+        </div>
+      </div>
+      <div class="form-group mb-6">
+        <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-company">Company / Organization</label>
+        <input id="booking-company" type="text" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]" placeholder="Company or organization name" autocomplete="organization">
+      </div>
+      <div class="form-row grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div class="form-group mb-6">
+          <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-type">Enquiry Type</label>
+          <select id="booking-type" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]">
+            <option value="" disabled selected>Select type</option>
+            <option>Concert / Performance</option>
+            <option>Festival</option>
+            <option>Brand Collaboration</option>
+            <option>Media / Interview</option>
+            <option>Corporate</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group mb-6">
+          <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-artist">Artist (Optional)</label>
+          <select id="booking-artist" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]">
+            <option value="">Any artist</option>
+            <option>HAZE</option>
+            <option>RYN</option>
+            <option>ZAFRI</option>
+            <option>DARA</option>
+            <option>MXLAN</option>
+            <option>SYAZ</option>
+            <option>LUQMAN</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group mb-6">
+        <label class="form-label text-xs tracking-widest mb-2.5 block uppercase font-mono" for="booking-message">Message</label>
+        <textarea id="booking-message" class="form-control w-full appearance-none border border-neutral-800 bg-neutral-800 text-sm text-neutral-100 outline-none placeholder:text-neutral-500 focus:border-[var(--accent)] focus:bg-[rgba(255,58,30,0.02)]" placeholder="Tell us about the event, date, location, and your requirements..."></textarea>
+      </div>
+      <button class="form-submit border-0 bg-[var(--accent)] text-black hover:bg-[var(--accent2)] hover:text-white text-xs tracking-widest font-bold flex w-full items-center justify-center gap-2.5 p-4.5 uppercase font-mono" type="button">
+        Send Enquiry
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9h10M9 4l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <footer class="border-t border-neutral-800 bg-neutral-950 px-5 pb-6 pt-10 md:px-6 md:pb-10 md:pt-16 lg:px-12">
+    <div class="footer-top mb-15 grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+      <div class="footer-brand">
+        <a class="footer-logo text-3xl mb-4 inline-block cursor-pointer no-underline font-display" href="/">ENOTECH<span class="text-[var(--accent)]">.</span></a>
+        <p class="footer-tagline text-neutral-500 text-sm font-light mb-6 max-w-[280px] leading-[1.65]">Music Without Limits. A music label nurturing local talent for the global stage.</p>
+        <div class="footer-social flex gap-2.5">
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Instagram">IG</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="TikTok">TK</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="YouTube">YT</a>
+          <a class="social-pill border border-neutral-800 text-neutral-500 hover:border-[var(--accent)] hover:bg-[rgba(255,58,30,0.06)] hover:text-[var(--accent)] text-xs tracking-wider no-underline font-mono" href="#" title="Spotify">SP</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Navigation</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/">Home</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artists">Artists</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/releases">Releases</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/news">News</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Artists</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">HAZE</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">RYN</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">ZAFRI</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">DARA</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/artist-detail">MXLAN</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title text-neutral-500 text-xs tracking-widest uppercase font-mono">Contact</div>
+        <ul class="flex list-none flex-col gap-2.5">
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="/booking">Booking</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="mailto:hello@enotechmusicgroup.com">hello@enotechmusicgroup.com</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Terms of Use</a></li>
+          <li><a class="text-sm text-neutral-500 hover:text-neutral-100 no-underline" href="#">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-neutral-500 text-xs tracking-wider flex flex-wrap items-center justify-between gap-3 border-t border-neutral-800 pt-6 uppercase font-mono">
+      <span>© 2026 ENOTECH Music Group. All rights reserved.</span>
+      <span>Kuala Lumpur, Malaysia</span>
+      <span class="text-[var(--accent)]">MUSIC WITHOUT LIMITS</span>
+    </div>
+  </footer>
+<script src="/assets/js/main.js?v=1781892611"></script>
+</body>
+</html>
