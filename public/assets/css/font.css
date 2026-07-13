@@ -1,0 +1,41 @@
+/* ─── TYPOGRAPHY LAYER ────────────────────────────────────── */
+
+/* Font utility classes */
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Font size scale */
+html {
+  font-size: 16px;
+}
+
+h3 {
+  font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(2.5rem, 5vw, 5.5rem);
+}
+
+.stat-number {
+  font-size: clamp(3rem, 5vw, 5.5rem);
+}
+
+.release-title {
+  font-size: clamp(3rem, 5vw, 6rem);
+}
+
+h1 {
+  font-size: clamp(5rem, 13vw, 14rem);
+}
+
+@media (max-width: 640px) {
+  .home-hero__title {
+    font-size: clamp(4rem, 18vw, 7rem);
+  }
+}

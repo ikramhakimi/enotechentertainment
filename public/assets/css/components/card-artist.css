@@ -1,0 +1,78 @@
+/* ─── CARD ARTIST ─────────────────────────────────────────── */
+.card-artist__bg {
+  transition: transform 0.7s var(--ease);
+}
+
+.card-artist:hover .card-artist__bg {
+  transform: scale(1.06);
+}
+
+.card-artist--v1 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(180, 100, 255, 0.25) 0%, transparent 60%),
+    linear-gradient(180deg, #120818 0%, #080808 100%);
+}
+
+.card-artist--v2 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(255, 58, 30, 0.22) 0%, transparent 60%),
+    linear-gradient(180deg, #1a0808 0%, #080808 100%);
+}
+
+.card-artist--v3 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(0, 207, 255, 0.2) 0%, transparent 60%),
+    linear-gradient(180deg, #081218 0%, #080808 100%);
+}
+
+.card-artist--v4 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(255,58,30, 0.2) 0%, transparent 60%),
+    linear-gradient(180deg, #121500 0%, #080808 100%);
+}
+
+.card-artist--v5 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(255, 180, 0, 0.2) 0%, transparent 60%),
+    linear-gradient(180deg, #1a1000 0%, #080808 100%);
+}
+
+.card-artist--v6 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(0, 220, 130, 0.2) 0%, transparent 60%),
+    linear-gradient(180deg, #081510 0%, #080808 100%);
+}
+
+.card-artist--v7 .card-artist__bg {
+  background: radial-gradient(ellipse at 50% 20%, rgba(255, 80, 180, 0.2) 0%, transparent 60%),
+    linear-gradient(180deg, #18080f 0%, #080808 100%);
+}
+
+.card-artist--v7 {
+  grid-column: 2;
+}
+
+.card-artist__overlay {
+  background: linear-gradient(to top, rgba(8, 8, 8, 1) 0%, rgba(8, 8, 8, 0.2) 50%, transparent 100%);
+}
+
+.card-artist__name {
+  transition: color 0.2s;
+}
+
+.card-artist__hover {
+  background: rgba(255,58,30, 0.04);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.card-artist:hover .card-artist__hover {
+  opacity: 1;
+}
+
+.card-artist__view-btn {
+  border: 1px solid var(--accent);
+  padding: 10px 24px;
+  opacity: 0;
+  transform: translateY(10px) scale(0.95);
+  transition: opacity 0.3s 0.05s, transform 0.3s 0.05s var(--ease);
+}
+
+.card-artist:hover .card-artist__view-btn {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}

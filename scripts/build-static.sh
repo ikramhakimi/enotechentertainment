@@ -17,6 +17,8 @@ routes=(
 )
 
 rm -rf "$PUBLIC_DIR"
+mkdir -p "$PUBLIC_DIR"
+cp -R "$ROOT_DIR/assets" "$PUBLIC_DIR/assets"
 
 for route in "${routes[@]}"; do
   name="${route%%:*}"

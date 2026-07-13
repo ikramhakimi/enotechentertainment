@@ -1,0 +1,127 @@
+/* ─── HOME HERO ───────────────────────────────────────────── */
+.home-hero__bg {
+  background:
+    linear-gradient(to right, rgba(8, 8, 8, 0.85) 40%, transparent),
+    linear-gradient(to top, rgba(8, 8, 8, 0.9) 20%, transparent 60%);
+}
+
+.home-hero__visual {
+  background:
+    radial-gradient(ellipse at 70% 40%, rgba(255,58,30, 0.06) 0%, transparent 55%),
+    radial-gradient(ellipse at 30% 80%, rgba(255, 58, 30, 0.08) 0%, transparent 50%),
+    linear-gradient(135deg, #0f0f0f 0%, #1a1510 50%, #0a0a10 100%);
+}
+
+/* Simulated artist silhouette */
+.home-hero__visual::after {
+  content: '';
+  position: absolute;
+  right: 8%;
+  bottom: 0;
+  width: 42%;
+  height: 95%;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(255,58,30, 0.12) 0%, transparent 40%),
+    linear-gradient(to bottom, transparent 0%, rgba(255, 58, 30, 0.05) 60%, transparent 100%);
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 0.7), transparent);
+}
+
+/* Abstract geometric accent */
+.home-hero__visual::before {
+  content: '';
+  position: absolute;
+  right: 15%;
+  top: 15%;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba(255,58,30, 0.08);
+  border-radius: 50%;
+  animation: pulse-ring 6s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+.home-hero__badge {
+  animation: fadeIn 0.6s 0.2s both;
+}
+
+.home-hero__badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: var(--accent2);
+  border-radius: 50%;
+  animation: blink 1.4s infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.home-hero__title {
+  animation: fadeIn 0.7s 0.3s both;
+}
+
+.home-hero__title em {
+  font-style: normal;
+  display: block;
+}
+
+.home-hero__sub {
+  animation: fadeIn 0.7s 0.5s both;
+}
+
+.home-hero__actions {
+  animation: fadeIn 0.7s 0.7s both;
+}
+
+/* HERO SCROLL INDICATOR */
+.home-hero__scroll {
+  animation: fadeIn 1s 1s both;
+}
+
+.home-hero__scroll-line {
+  width: 1px;
+  height: 60px;
+  animation: scrollDrop 2s ease-in-out infinite;
+}
+
+@keyframes scrollDrop {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+
+  51% {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
