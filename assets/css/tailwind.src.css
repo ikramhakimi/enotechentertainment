@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./components/button.css";
+@import "./components/home-hero.css";
+@import "./components/card-artist.css";
+
+@theme {
+  --text-xs: 12px;
+}
+
+@source "../../views/**/*.php";
+@source "../../assets/js/**/*.js";

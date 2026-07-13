@@ -1,0 +1,19 @@
+/* ─── BUTTONS ────────────────────────────────────────────── */
+.btn {
+  @apply inline-flex items-center gap-2 font-semibold shadow-none transition duration-200 hover:shadow-none;
+  padding: 14px 30px;
+  cursor: pointer;
+  transition-property: background, color, border-color, transform;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn svg {
+  transition: transform 0.2s var(--ease);
+}
+
+.btn:hover svg {
+  transform: translateX(4px);
+}
